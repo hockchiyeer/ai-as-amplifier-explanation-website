@@ -265,6 +265,37 @@ export const ms: BaseContent = {
       'Vibe Coding ialah amalan menggunakan AI sebagai rakan kerjasama untuk memperkuat kelajuan pembangunan, kualiti kod dan keupayaan menyelesaikan masalah. Daripada menggantikan pembangun, AI menambah baik pertimbangan mereka dan mempercepatkan output mereka.',
     usefulTip:
       '**Petua Berguna:** Sentiasa bangunkan rangka aplikasi yang berfungsi sepenuhnya menggunakan alat berejen (seperti [Manus AI](https://manus.im/) atau [Claude AI](https://claude.ai/)), alat pengekodan AI berasaskan kanvas ([Google Gemini Canvas](https://gemini.google.com/canvas), [ChatGPT Canvas](https://chatgpt.com/)), atau minta [DeepSeek](https://deepseek.com/) menulis rangka Aplikasi Satu Halaman (Single Page Application) yang boleh dimuat turun atau dijalankan di Web. Kemudian, muat turun keseluruhan kod sumber aplikasi untuk meneruskan vibe-coding, pemfaktoran semula dan pengembangan ciri aplikasi menggunakan pemalam atau sambungan IDE daripada pelbagai model AI ([Antigravity](https://antigravity.google/), [VS Code MS Copilot](https://github.com/features/copilot), [VS Code Codex Extension](https://openai.com/codex/), dll.). Ini membolehkan AI memanfaatkan sepenuhnya "Kesan Pengkompaun" (Compounding Effect) di atas asas yang kukuh, dan bukannya cuba menjana setiap ciri yang anda bayangkan tanpa konteks, data atau butiran pembangunan dan reka bentuk sistem yang mencukupi.',
+    principles: {
+      "title": "Prinsip: Bina Keupayaan Sendiri, Bukan Sekadar Meminjam",
+      "items": [
+        {
+          "title": "Perkasakan Individu dan Organisasi Membina Prototaip dan MVP Sendiri",
+          "paragraphs": [
+            "AI membolehkan individu, jabatan dan organisasi membangunkan sendiri Prototaip dan Produk Berdaya Maju Minimum (MVP).",
+            "Setelah aplikasi awal dibangunkan dan disahkan, ia perlu diserahkan kepada pasukan pembangunan dan penyelenggaraan IT profesional untuk kejuruteraan lanjut, pengukuhan keselamatan, peningkatan kebolehskalaan serta pembaikan kelemahan keselamatan siber dan data."
+          ],
+          "highlight": "🛡️ Aplikasi janaan AI tidak patut dilancarkan terus ke persekitaran pengeluaran tanpa semakan kejuruteraan dan penilaian keselamatan yang sewajarnya. Kerugian kewangan dan operasi akibat serangan siber boleh jauh melebihi penjimatan kos awal daripada pembangunan berbantukan AI."
+        },
+        {
+          "title": "Pemerkasaan AI Tidak Semestinya Membina Keupayaan Jangka Panjang",
+          "paragraphs": [
+            "Pada pandangan saya, menggunakan AI untuk menjana teks, kandungan pemasaran, imej, video dan audio, serta terlalu bergantung pada Ejen AI, terutamanya memberikan apa yang saya panggil **Keupayaan Pinjaman** (Borrowed Capability).",
+            "Ia tidak semestinya mewujudkan keupayaan yang boleh dimiliki dan dikekalkan sendiri oleh individu, jabatan atau organisasi dalam jangka panjang.",
+            "Bayangkan jika perkhidmatan chatbot AI utama mengalami gangguan global, menaikkan yuran langganan atau mengurangkan peruntukan token harian pengguna."
+          ],
+          "highlight": "⚠️ Individu dan organisasi yang amat bergantung pada perkhidmatan AI awan akan berdepan kos operasi yang lebih tinggi dan risiko kesinambungan perniagaan."
+        },
+        {
+          "title": "Bina Keupayaan Sendiri, Bukan Sekadar Meminjam Keupayaan",
+          "paragraphs": [
+            "Gunakan AI untuk membangunkan program automasi dan aplikasi perisian yang boleh terus beroperasi sendiri tanpa memerlukan akses berterusan kepada perkhidmatan AI.",
+            "Setelah dibangunkan, dilancarkan dan diselenggara dengan betul, aplikasi ini boleh diguna semula tanpa caj perkhidmatan AI berulang untuk operasi biasa.",
+            "Dengan kata lain, gunakan AI sebagai pemecut pembangunan untuk membina sesuatu yang anda miliki, bukannya bergantung selama-lamanya pada perkhidmatan AI itu."
+          ],
+          "highlight": "⚙️ TULIS SEKALI, JALANKAN DI MANA-MANA DAN BILA-BILA MASA DENGAN KOS MINIMUM."
+        }
+      ]
+    },
     tools: {
       title: 'Alat AI Dunia Sebenar dalam Tindakan',
       bugGenie: {
@@ -296,6 +327,105 @@ export const ms: BaseContent = {
         ],
         githubLink: { label: 'Kod Sumber Github', url: 'https://github.com/hockchiyeer/google-ai-studio-generated-agile-maturity-assessment-app' },
         appLink: { label: 'Aplikasi', url: 'https://hockchiyeer.github.io/google-ai-studio-generated-agile-maturity-assessment-app' },
+        approach: "**Pendekatan pembangunan:** menukar alat penilaian berasaskan Excel yang mengandungi makro kepada aplikasi kendiri menggunakan DeepSeek, diikuti penambahbaikan dan pengukuhan berulang dengan model AI lain.",
+        conversationLink: {
+          "label": "Perbualan pembangunan DeepSeek",
+          "url": "https://chat.deepseek.com/share/8ckgtd2xyqczu1s9i5"
+        },
+        demoLink: {
+          "label": "Aplikasi demo (diperhalusi dengan model AI lain)",
+          "url": "https://hockchiyeer.github.io/agile-project-maturity-assessment-app/"
+        },
+        sourceLink: {
+          "label": "Kod sumber terbuka (projek bermula dengan DeepSeek)",
+          "url": "https://github.com/hockchiyeer/agile-project-maturity-assessment-app"
+        },
+      },
+      secretariat: {
+        "name": "Sistem Pengurusan Sekretariat Persatuan",
+        "subtitle": "Aplikasi Satu Halaman HTML & JavaScript",
+        "description": "Sistem tersuai untuk operasi pentadbiran harian sekretariat persatuan Cina di Malaysia.",
+        "approach": "**Pendekatan pembangunan:** beberapa model AI menyumbang kepada pembangunan, penilaian keperluan, penambahbaikan dan pembaikan hutang teknikal.",
+        "features": [],
+        "stages": [
+          {
+            "title": "ChatGPT – Keperluan Awal dan Pembangunan Aplikasi",
+            "description": "Projek ini bermula daripada soalan seorang peserta bengkel tentang bagaimana AI boleh membantu sekretariat. Saya mula-mula menggunakan ChatGPT untuk memperhalusi jawapan awal saya tentang cara Vibe Coding membantu membangunkan alat tersuai, kemudian memintanya menjana sistem tersebut.",
+            "links": [
+              {
+                "label": "Perbualan ChatGPT",
+                "url": "https://chatgpt.com/share/6b2499a4-83f4-83ec-99c4-8e80a7c60252"
+              }
+            ]
+          },
+          {
+            "title": "Meta AI – Penilaian Jurang Keperluan dan Penambahbaikan",
+            "description": "Menilai jurang antara aplikasi janaan ChatGPT dengan keperluan operasi sebenar, kemudian membuat penambahbaikan dan pembetulan yang perlu.",
+            "links": [
+              {
+                "label": "Perbualan Meta AI",
+                "url": "https://www.meta.ai/share/c/no0lprvQut"
+              }
+            ]
+          },
+          {
+            "title": "Claude AI – Penilaian Lanjut, Penambahbaikan dan Pengukuhan Teknikal",
+            "description": "Menilai aplikasi yang dijana ChatGPT dan ditambah baik Meta AI, menutup jurang yang masih ada dan mengukuhkannya. Perbualan di bawah merekodkan pembaikan hutang teknikal.",
+            "links": [
+              {
+                "label": "Perbualan Claude ①",
+                "url": "https://claude.ai/share/2e6160e3-ed95-4b7a-9d93-e93ee476b4a0"
+              },
+              {
+                "label": "Perbualan Claude ②",
+                "url": "https://claude.ai/share/5aff4b54-c47f-4c54-a570-1ab74987af47"
+              },
+              {
+                "label": "Perbualan Claude ③",
+                "url": "https://claude.ai/share/7f9d3319-e44d-49d5-bfba-0211dabbb048"
+              },
+              {
+                "label": "Perbualan Claude ④",
+                "url": "https://claude.ai/share/55a454f6-5a40-4cef-8634-72a01bc97d6f"
+              }
+            ]
+          }
+        ],
+        "note": {
+          "title": "💡 Pembangunan Berbilang Model: Kerjasama dan Kesinambungan Antara Model",
+          "paragraphs": [
+            "Saya menggunakan empat akaun e-mel berbeza untuk mendapatkan tambahan peruntukan token percuma.",
+            "Saya memindahkan keseluruhan sejarah perbualan dan log pelaksanaan arahan CLI daripada satu model AI kepada model seterusnya, terutamanya apabila model sebelumnya belum menyiapkan tugas pembangunannya.",
+            "Ini membolehkan model AI yang berlainan, walaupun tiada pengetahuan awal tentang projek, memahami perbincangan, kemajuan pembangunan dan kod yang dijana, lalu meneruskan tugas yang belum selesai, tanpa bergantung semata-mata pada satu penyedia atau model AI."
+          ]
+        },
+        "sourceLink": {
+          "label": "Kod sumber terbuka muktamad",
+          "url": "https://github.com/hockchiyeer/malaysian-chinese-association-secretariat-management-system"
+        }
+      },
+      swotTows: {
+        "name": "Analisis SWOT-TOWS: Enjin Sintesis Strategi",
+        "subtitle": "Aplikasi analisis dan sintesis strategi",
+        "description": "Menyokong analisis strategi organisasi melalui dua rangka kerja yang saling melengkapi.",
+        "approach": "**Pendekatan pembangunan:** Google Gemini Canvas untuk penjanaan awal aplikasi, diikuti penambahbaikan dan pengukuhan melalui Google AI Studio.",
+        "features": [
+          "**Analisis SWOT** mengenal pasti Kekuatan, Kelemahan, Peluang dan Ancaman",
+          "**Analisis TOWS** membina daripada dapatan SWOT dengan menghubungkan kekuatan dan kelemahan dalaman dengan peluang dan ancaman luaran",
+          "Contoh: manfaatkan kekuatan untuk merebut peluang luaran"
+        ],
+        "canvasLink": {
+          "label": "Versi awal Gemini Canvas",
+          "url": "https://share.gemini.google/IKCaaxApA5xR"
+        },
+        "aiStudioLink": {
+          "label": "Versi diperkukuh Google AI Studio",
+          "url": "https://ai.studio/apps/2567c7ce-3835-409b-a37a-508372727390"
+        },
+        "sourceLink": {
+          "label": "Kod sumber terbuka muktamad",
+          "url": "https://github.com/hockchiyeer/swot-tows-analysis-app"
+        }
       },
     },
     toolRankings: {
@@ -308,6 +438,14 @@ export const ms: BaseContent = {
         { rank: 4, name: 'GitHub Copilot Free - GPT-4.1 mini model', score: '5.8/10', url: 'https://github.com/features/copilot' },
         { rank: 5, name: 'Google Antigravity - Gemini Pro 3.1 High Thinking', score: '5.6/10', url: 'https://antigravity.google/' },
       ],
+    },
+    closing: {
+      "title": "Kata Akhir",
+      "paragraphs": [
+        "Contoh-contoh ini menunjukkan bahawa AI bukan sekadar alat untuk menjana teks, imej, video atau menjawab soalan. Ia juga boleh membantu kita membina keupayaan pembangunan perisian sendiri.",
+        "Nilai sebenar penggunaan AI bukan hanya diukur pada banyaknya kerja yang AI lakukan bagi pihak kita, tetapi sama ada kita dapat menggunakannya untuk mewujudkan keupayaan yang boleh diguna semula, mampan dan beroperasi sendiri."
+      ],
+      "motto": "🚀 Jangan sekadar meminjam keupayaan AI. Gunakan AI untuk membina keupayaan sendiri."
     },
   },
 

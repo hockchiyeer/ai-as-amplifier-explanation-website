@@ -4,7 +4,6 @@ import { ThemeProvider } from "./contexts/ThemeContext";
 import { LanguageProvider } from "./contexts/LanguageContext";
 import ErrorBoundary from "./components/ErrorBoundary";
 import Home from "./pages/Home";
-import I18nDebug from "./components/I18nDebug";
 import { ProgressProvider } from "./contexts/ProgressContext";
 import { SlideViewerProvider } from "./components/SlideViewer";
 
@@ -18,7 +17,6 @@ function App() {
               <TooltipProvider>
                 <Toaster />
                 <Home />
-                <I18nDebug />
               </TooltipProvider>
             </SlideViewerProvider>
           </ProgressProvider>

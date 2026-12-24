@@ -108,7 +108,7 @@ Then simply double-click `index.html` (in the root or in `AI_Amplifier_Standalon
 Notes:
 - **Editing wording without rebuilding**: `index.html` loads `content.js` first, and anything defined in `window.AI_AMPLIFIER_CONTENT` overrides the built-in text. Edit the text values in `content.js` and refresh. Re-running the build regenerates `content.js` from `i18n.ts` (overwriting manual edits), so make lasting wording changes in `i18n.ts` / `i18n.ms.ts`.
 - **Slides and downloads**: the standalone page reads slide screenshots from `resources/slides/` (synced from `client/public/slides/` by the build) and PPTX downloads from `resources/data/pptx/`.
-- **Folder size**: `resources/data/pptx_images/` (generated images used only by the Express server) is skipped in `AI_Amplifier_Standalone/`; pass `--full` (`npm run build:standalone -- --full`) to include it.
+- **Folder size**: `resources/data/pptx_images/` (source images for `scripts/build_slide_assets.py`; the website itself never reads them) is skipped in `AI_Amplifier_Standalone/`; pass `--full` (`npm run build:standalone -- --full`) to include it.
 - The normal full-stack app (`npm run dev` / `npm run build`, or the `pnpm` equivalents) is unchanged.
 
 ## 📖 Using the Slide Showcase
@@ -154,13 +154,14 @@ The suite is expected to pass in full; the stale `neural-sections` test that imp
 *   **Tri-lingual Content**: `client/src/lib/i18n.ts` holds the original English and Chinese content; `i18n.ms.ts` holds Bahasa Melayu (same keys as English); `i18n.ui.ts` holds the interface strings (step labels, viewer controls, ARIA text) for all three languages.
 *   **Slide Showcase Component**: the deck cards live in `client/src/components/PptShowcase.tsx`; the shared viewer is `SlideViewer.tsx`; step controls and the "See it in the slides" strips are in `StepKit.tsx`.
 *   **Slide screenshots**: `client/public/slides/<deck>/slide-NN.png` plus `client/src/lib/slides-data.json` (slide titles/text). Regenerate both with `python3 scripts/build_slide_assets.py` (needs `pip install python-pptx`) after changing a deck. Which slides illustrate which step is set in `SLIDE_REFS` in `client/src/lib/slides.ts`.
-*   **Missing translation keys**: in development, open `http://localhost:3000/?i18nDebug=1` to show a small "i18n (N)" panel that lists any i18n paths that fell back to English (it is hidden by default and never included in production or standalone builds).
+*   **Vibe Coding content**: `vibeCoding` in the i18n files holds `principles`, the project cards under `tools` and the `closing` block, rendered by `client/src/components/VibeCodingBlocks.tsx`. To add a project, add one more object under `tools` (in every language, or in `content.js`): `name` is required; `subtitle`, `description`, `approach`, `features`, `stages`, `note` are optional; every `{ label, url }` property is listed as a link.
 *   **Links & formatting inside content**: any string in the content files can use `[label](https://…)` and `**bold**`, rendered safely by `client/src/components/RichText.tsx`. Translate the label, keep the URL identical in every language — see "Inline links in content strings" in [CONTENT_2026-06-20.md](docs/archive/CONTENT_2026-06-20.md).
 *   **Static file URLs**: `client/src/lib/assets.ts` decides where slides and PPTX files are loaded from (server routes in the normal app, `./resources/…` in the standalone build).
 *   **Database Schema**: Update your Drizzle schema in the `drizzle/` directory and use the provided `db:push` script (`pnpm db:push` / `npm run db:push`) to generate and run migrations.
 
 ### Troubleshooting
 
+*   **`[OAuth] ERROR: OAUTH_SERVER_URL is not configured` / `[Auth] Missing session cookie`**: expected when running locally without sign-in configured. The tutorial still works, and a deck download falls back to the public `/pptx/<file>` link.
 *   **Port in Use**: The dev script automatically attempts to find an available port starting from 3000 up to 3019. Check if any background services are blocking these ports.
 *   **TypeScript Errors**: Ensure the dependencies are installed (see Installation) so that all necessary `@types/*` packages are available to your IDE.
 *   **npm reports `ERESOLVE` (peer dependency conflict)**: the project uses Vite 7 and React 19, while `@builder.io/vite-plugin-jsx-loc` expects Vite 4/5 and `@testing-library/react@14` expects React 18. Install with `npm install --legacy-peer-deps`; the same flag is needed for `npm audit fix --legacy-peer-deps`. pnpm does not need it.

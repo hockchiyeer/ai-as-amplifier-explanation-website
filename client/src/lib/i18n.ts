@@ -267,6 +267,37 @@ const base = {
         'Vibe Coding is the practice of using AI as a collaborative partner to amplify development velocity, code quality, and problem-solving capability. Rather than replacing developers, AI augments their judgment and accelerates their output.',
       usefulTip:
         '**Useful Tip:** Always develop a fully functioning application skeleton using an agentic tool (such as [Manus AI](https://manus.im/) or [Claude AI](https://claude.ai/)), a canvas/AI coding tool ([Google Gemini Canvas](https://gemini.google.com/canvas), [ChatGPT Canvas](https://chatgpt.com/)), or even ask [DeepSeek](https://deepseek.com/) to write a Single Page Application skeleton that is downloadable or runnable on the Web. Then, download the entire application source code to further vibe-code, refactor and expand the application features using different AI models\' IDE plugins or extensions ([Antigravity](https://antigravity.google/), [VS Code MS Copilot](https://github.com/features/copilot), [VS Code Codex Extension](https://openai.com/codex/), etc.). This allows the AI to fully leverage its "Compounding Effect" on a solid foundation, rather than attempting to generate every feature you envision in the absence of sufficient context, data, or system development and design details.',
+      principles: {
+        "title": "Principles: Build Your Own Capability, Not Just Borrow It",
+        "items": [
+          {
+            "title": "Empower Individuals and Organisations to Build Their Own Prototypes and MVPs",
+            "paragraphs": [
+              "AI enables individuals, departments and organisations to independently develop their own Prototypes and Minimum Viable Products (MVPs).",
+              "Once the initial application has been developed and validated, it should be handed over to professional IT development and maintenance teams for further engineering, security hardening, scalability improvements and remediation of cybersecurity and data security vulnerabilities."
+            ],
+            "highlight": "🛡️ AI-generated applications should not be deployed directly into production environments without proper engineering reviews and security assessments. The potential financial and operational losses resulting from a cyberattack could far exceed the initial cost savings achieved through AI-assisted development."
+          },
+          {
+            "title": "AI Enablement Does Not Necessarily Build Long-Term Capabilities",
+            "paragraphs": [
+              "In my view, using AI to generate text, marketing content, images, videos and audio, as well as becoming overly dependent on AI Agents, primarily provides what I call **Borrowed Capability**.",
+              "It does not necessarily create capabilities that individuals, departments or organisations can independently own and sustain over the long term.",
+              "Consider what might happen if major AI chatbot services experience global outages, increase subscription fees or reduce users' daily token allowances."
+            ],
+            "highlight": "⚠️ Individuals and organisations that depend heavily on cloud-based AI services would face increased operational costs and potential business continuity risks."
+          },
+          {
+            "title": "Build Own Capability, Not Just Borrow Capability",
+            "paragraphs": [
+              "Use AI to develop automation programs and software applications that can continue operating independently without requiring continuous access to AI services.",
+              "Once properly developed, deployed and maintained, these applications can be reused without incurring recurring AI service charges for their normal operation.",
+              "In other words, use AI as a development accelerator to build something that you can own, rather than becoming permanently dependent on the AI service itself."
+            ],
+            "highlight": "⚙️ WRITE ONCE, RUN EVERYWHERE AND EVERYTIME WITH MINIMUM COST."
+          }
+        ]
+      },
       tools: {
         title: 'Real-World AI Tools in Action',
         bugGenie: {
@@ -295,6 +326,105 @@ const base = {
           ],
           githubLink: { label: 'Github Source Code', url: 'https://github.com/hockchiyeer/google-ai-studio-generated-agile-maturity-assessment-app' },
           appLink: { label: 'Application', url: 'https://hockchiyeer.github.io/google-ai-studio-generated-agile-maturity-assessment-app' },
+          approach: "**Development approach:** converting an Excel-based assessment tool containing macros into a standalone application using DeepSeek, followed by iterative refinement and hardening with other AI models.",
+          conversationLink: {
+            "label": "DeepSeek development conversations",
+            "url": "https://chat.deepseek.com/share/8ckgtd2xyqczu1s9i5"
+          },
+          demoLink: {
+            "label": "Demo app (refined with other AI models)",
+            "url": "https://hockchiyeer.github.io/agile-project-maturity-assessment-app/"
+          },
+          sourceLink: {
+            "label": "Open-source code (DeepSeek-initiated project)",
+            "url": "https://github.com/hockchiyeer/agile-project-maturity-assessment-app"
+          },
+        },
+        secretariat: {
+          "name": "Association Secretariat Management System",
+          "subtitle": "HTML & JavaScript Single Page Application",
+          "description": "A customised system for the daily administrative operations of a Malaysian Chinese association's secretariat.",
+          "approach": "**Development approach:** multiple AI models contributing to development, requirements assessment, refinement and technical debt remediation.",
+          "features": [],
+          "stages": [
+            {
+              "title": "ChatGPT – Initial Requirements and Application Development",
+              "description": "The project originated from a workshop participant's question about how AI could help a secretariat. I first used ChatGPT to refine my preliminary response on how Vibe Coding could help develop customised tools, then asked it to generate the system.",
+              "links": [
+                {
+                  "label": "ChatGPT conversation",
+                  "url": "https://chatgpt.com/share/6b2499a4-83f4-83ec-99c4-8e80a7c60252"
+                }
+              ]
+            },
+            {
+              "title": "Meta AI – Requirements Gap Assessment and Improvements",
+              "description": "Assessed the gaps between the ChatGPT-generated application and actual operational requirements, then made the necessary improvements and corrections.",
+              "links": [
+                {
+                  "label": "Meta AI conversation",
+                  "url": "https://www.meta.ai/share/c/no0lprvQut"
+                }
+              ]
+            },
+            {
+              "title": "Claude AI – Further Assessment, Refinement and Technical Hardening",
+              "description": "Evaluated the application generated by ChatGPT and improved by Meta AI, closed remaining gaps and hardened it. The conversations below document the technical debt remediation.",
+              "links": [
+                {
+                  "label": "Claude conversation ①",
+                  "url": "https://claude.ai/share/2e6160e3-ed95-4b7a-9d93-e93ee476b4a0"
+                },
+                {
+                  "label": "Claude conversation ②",
+                  "url": "https://claude.ai/share/5aff4b54-c47f-4c54-a570-1ab74987af47"
+                },
+                {
+                  "label": "Claude conversation ③",
+                  "url": "https://claude.ai/share/7f9d3319-e44d-49d5-bfba-0211dabbb048"
+                },
+                {
+                  "label": "Claude conversation ④",
+                  "url": "https://claude.ai/share/55a454f6-5a40-4cef-8634-72a01bc97d6f"
+                }
+              ]
+            }
+          ],
+          "note": {
+            "title": "💡 Multi-Model Development: Cross-Model Collaboration and Continuity",
+            "paragraphs": [
+              "I used four different email accounts to obtain additional free token allowances.",
+              "I transferred the complete conversation history and CLI Command Execution Logs from one AI model to the next, particularly when the previous model had not completed its assigned development tasks.",
+              "This allowed a different AI model, despite having no prior knowledge of the project, to understand the previous discussions, development progress and generated code, then continue the outstanding tasks, rather than relying exclusively on a single AI provider or model."
+            ]
+          },
+          "sourceLink": {
+            "label": "Final open-source code",
+            "url": "https://github.com/hockchiyeer/malaysian-chinese-association-secretariat-management-system"
+          }
+        },
+        swotTows: {
+          "name": "SWOT-TOWS Analysis: Strategy Synthesis Engine",
+          "subtitle": "Strategy analysis and synthesis application",
+          "description": "Supports organisational strategy analysis through two complementary frameworks.",
+          "approach": "**Development approach:** Google Gemini Canvas for initial application generation, followed by further refinement and hardening through Google AI Studio.",
+          "features": [
+            "**SWOT Analysis** identifies Strengths, Weaknesses, Opportunities and Threats",
+            "**TOWS Analysis** builds on SWOT findings, connecting internal strengths and weaknesses with external opportunities and threats",
+            "Example: leverage strengths to capture external opportunities"
+          ],
+          "canvasLink": {
+            "label": "Initial Gemini Canvas version",
+            "url": "https://share.gemini.google/IKCaaxApA5xR"
+          },
+          "aiStudioLink": {
+            "label": "Hardened Google AI Studio version",
+            "url": "https://ai.studio/apps/2567c7ce-3835-409b-a37a-508372727390"
+          },
+          "sourceLink": {
+            "label": "Final open-source code",
+            "url": "https://github.com/hockchiyeer/swot-tows-analysis-app"
+          }
         },
       },
       toolRankings: {
@@ -307,6 +437,14 @@ const base = {
           { rank: 4, name: 'GitHub Copilot Free - GPT-4.1 mini model', score: '5.8/10', url: 'https://github.com/features/copilot' },
           { rank: 5, name: 'Google Antigravity - Gemini Pro 3.1 High Thinking', score: '5.6/10', url: 'https://antigravity.google/' },
         ],
+      },
+      closing: {
+        "title": "Final Thoughts",
+        "paragraphs": [
+          "These examples illustrate that AI is not merely a tool for generating text, images, videos or answering questions. It can also help us establish our own software development capabilities.",
+          "The real value of AI adoption should be measured not only by how much work AI can perform on our behalf, but by whether we can use it to create reusable, sustainable and independently operable capabilities."
+        ],
+        "motto": "🚀 Don't just borrow AI capability. Use AI to build your own capability."
       },
     },
 
@@ -746,6 +884,37 @@ const base = {
         '敏捷编码是将 AI 作为协作伙伴来放大开发速度、代码质量和问题解决能力的实践。AI 不是替代开发者，而是增强他们的判断力并加速他们的输出。',
       usefulTip:
         '**实用技巧：** 起步时，优先使用AI代理（[Manus AI](https://manus.im/)、[Claude AI](https://claude.ai/)）或Canvas等AI辅助编码工具（[Google Gemini Canvas](https://gemini.google.com/canvas)、[ChatGPT Canvas](https://chatgpt.com/)），甚至干脆让[DeepSeek](https://deepseek.com/)生成可运行的单页应用原型，确保能在网页端直接预览。之后，下载完整源代码，结合本地IDE的各类AI编程助手插件（如 [Microsoft Copilot](https://github.com/features/copilot)、[OpenAI Codex](https://openai.com/codex/)、[Google Antigravity](https://antigravity.google/)等），快速扩展应用功能、以及优化用户体验。这能让AI在一个稳固的基础上充分发挥其“复利效应”（Compounding Effect），而不是在缺乏足够上下文、数据或系统开发设计细节的情况下，尝试生成你所设想的每一个功能。',
+      principles: {
+        "title": "应用理念与注意事项：Build Own Capability，而不是 Borrow Capability",
+        "items": [
+          {
+            "title": "AI 赋能个人及企业自主开发 Prototype 和 MVP",
+            "paragraphs": [
+              "AI 让任何公司、部门和个人，都能够直接开发自己的 Prototype（原型）和 Minimum Viable Product（最小可行产品，MVP）。",
+              "完成初步开发及验证之后，再交付专业的 IT 开发及维护团队，进一步加固、扩展系统，并修补系统的网络安全及资料安全漏洞。"
+            ],
+            "highlight": "⚠️ 而不是直接将 AI 生成的应用程序部署到正式环境（Production Environment）。原因很简单：遭受网络攻击所造成的损失，可能远远超过自己使用 AI 开发应用程序所节省下来的成本。"
+          },
+          {
+            "title": "AI 赋能不等于建立自己的长期能力",
+            "paragraphs": [
+              "我始终认为，让 AI 生成文字、文案、图像、视频和音频等内容，以及过分依赖 AI Agent，都只是**借来的能力（Borrowed Capability）**。",
+              "它们不是自己或本身单位／企业能够长期拥有的能力。",
+              "试想：如果 AI Chatbot 出现全球性故障、宕机，或提高收费，同时减少赋予用户的日常 Token 使用额度，会发生什么？"
+            ],
+            "highlight": "⚠️ 那么高度依赖 AI 云端服务的个人和企业，就必须承担更高的成本。"
+          },
+          {
+            "title": "最明智的 AI 应用方法：Build Own Capability，而不是 Borrow Capability",
+            "paragraphs": [
+              "运用 AI 来编写自动化程序或软件，让这些程序即使脱离 AI，也能够独立运作。",
+              "这些程序在完成编写之后，就不需要继续向 AI 商家支付任何费用。",
+              "换句话说，让 AI 成为开发加速器，打造自己拥有的东西，而不是永久依赖 AI 服务本身。"
+            ],
+            "highlight": "🚀 Write Once, Run Everywhere and Everytime with Minimum Cost"
+          }
+        ]
+      },
       tools: {
         title: '实际应用中的 AI 工具',
         bugGenie: {
@@ -774,6 +943,105 @@ const base = {
           ],
           githubLink: { label: 'Github代码链接', url: 'https://github.com/hockchiyeer/google-ai-studio-generated-agile-maturity-assessment-app' },
           appLink: { label: '应用链接', url: 'https://hockchiyeer.github.io/google-ai-studio-generated-agile-maturity-assessment-app' },
+          approach: "**开发方式：**上传包含 Macro 程序的 Excel 文档，要求 DeepSeek 将其转换为应用程序，再经其他 AI 模型迭代开发、持续修正及加固。",
+          conversationLink: {
+            "label": "DeepSeek 开发指令及调整对话",
+            "url": "https://chat.deepseek.com/share/8ckgtd2xyqczu1s9i5"
+          },
+          demoLink: {
+            "label": "演示应用程序（经其他 AI 模型加固）",
+            "url": "https://hockchiyeer.github.io/agile-project-maturity-assessment-app/"
+          },
+          sourceLink: {
+            "label": "开源源代码（DeepSeek 起步版项目）",
+            "url": "https://github.com/hockchiyeer/agile-project-maturity-assessment-app"
+          },
+        },
+        secretariat: {
+          "name": "华团秘书处行政管理系统",
+          "subtitle": "HTML 与 JavaScript 单页应用程序（Single Page Application）",
+          "description": "针对华团秘书处日常行政工作的客制化管理系统。",
+          "approach": "**开发方式：**多个 AI 模型接力完成开发、需求评估、改进与技术债（Technical Debt）修复。",
+          "features": [],
+          "stages": [
+            {
+              "title": "ChatGPT：初步构思及应用程序开发",
+              "description": "针对工作坊学员提出 AI 如何协助华团秘书处日常工作的问题，我先要求 ChatGPT 润饰草拟好的回复内容，介绍如何运用 Vibe Coding 生成客制化软件工具，再要求它直接生成这套系统。",
+              "links": [
+                {
+                  "label": "ChatGPT 对话",
+                  "url": "https://chatgpt.com/share/6b2499a4-83f4-83ec-99c4-8e80a7c60252"
+                }
+              ]
+            },
+            {
+              "title": "Meta AI：需求差距评估及改进",
+              "description": "评估 ChatGPT 生成的应用程序与实际需求之间的差距，并针对发现的问题进行改进与修复。",
+              "links": [
+                {
+                  "label": "Meta AI 对话",
+                  "url": "https://www.meta.ai/share/c/no0lprvQut"
+                }
+              ]
+            },
+            {
+              "title": "Claude AI：进一步评估、修复及加固",
+              "description": "评估由 ChatGPT 生成、再经 Meta AI 改进的应用程序与实际需求之间的差距，进一步改进、修复及加固。以下是技术债修复的相关对话记录。",
+              "links": [
+                {
+                  "label": "Claude 对话 ①",
+                  "url": "https://claude.ai/share/2e6160e3-ed95-4b7a-9d93-e93ee476b4a0"
+                },
+                {
+                  "label": "Claude 对话 ②",
+                  "url": "https://claude.ai/share/5aff4b54-c47f-4c54-a570-1ab74987af47"
+                },
+                {
+                  "label": "Claude 对话 ③",
+                  "url": "https://claude.ai/share/7f9d3319-e44d-49d5-bfba-0211dabbb048"
+                },
+                {
+                  "label": "Claude 对话 ④",
+                  "url": "https://claude.ai/share/55a454f6-5a40-4cef-8634-72a01bc97d6f"
+                }
+              ]
+            }
+          ],
+          "note": {
+            "title": "💡 请特别注意：跨模型协作与开发接续",
+            "paragraphs": [
+              "我使用了四个不同的 Email 账号，以获取更多免费的 Token 使用额度。",
+              "我只需要将之前负责开发、但尚未完成任务的 AI 模型的完整对话记录，以及 CLI Command Execution Logs，复制并粘贴给下一个 AI 模型。",
+              "这样，一个对之前开发过程毫无所知的 AI 模型，也能够掌握此前的讨论脉络、开发进度及程序生成结果，从而无缝衔接并继续完成尚未解决的任务。"
+            ]
+          },
+          "sourceLink": {
+            "label": "最终开源源代码",
+            "url": "https://github.com/hockchiyeer/malaysian-chinese-association-secretariat-management-system"
+          }
+        },
+        swotTows: {
+          "name": "SWOT-TOWS 分析：策略综合引擎",
+          "subtitle": "策略分析与综合应用程序",
+          "description": "协助组织进行策略分析与综合的应用程序。",
+          "approach": "**开发方式：**先通过 Google Gemini Canvas 生成初版，再通过 Google AI Studio 进一步加固。",
+          "features": [
+            "**SWOT 分析**识别组织的优势、劣势、机会与威胁",
+            "**TOWS** 以 SWOT 为基础制定策略，将优势与劣势同外部机会及威胁相结合",
+            "例如：运用自身优势把握外部机会"
+          ],
+          "canvasLink": {
+            "label": "Google Gemini Canvas 初版",
+            "url": "https://share.gemini.google/IKCaaxApA5xR"
+          },
+          "aiStudioLink": {
+            "label": "Google AI Studio 加固版",
+            "url": "https://ai.studio/apps/2567c7ce-3835-409b-a37a-508372727390"
+          },
+          "sourceLink": {
+            "label": "最终开源源代码",
+            "url": "https://github.com/hockchiyeer/swot-tows-analysis-app"
+          }
         },
       },
       toolRankings: {
@@ -786,6 +1054,14 @@ const base = {
           { rank: 4, name: 'GitHub Copilot Free - GPT-4.1 mini model', score: '5.8/10', url: 'https://github.com/features/copilot' },
           { rank: 5, name: 'Google Antigravity - Gemini Pro 3.1 High Thinking', score: '5.6/10', url: 'https://antigravity.google/' },
         ],
+      },
+      closing: {
+        "title": "最后总结",
+        "paragraphs": [
+          "这些案例说明：AI 不只是用来生成文字、图像或回答问题，也可以成为协助个人、部门及企业建立自身软件开发能力的工具。",
+          "我更重视的，不是 AI 能够替我们完成多少工作，而是我们能否善用 AI，将一次性的 AI 辅助，转化为自己可以长期拥有、重复使用，并以最低成本持续运作的能力。"
+        ],
+        "motto": "🚀 不只是借用 AI 的能力，而是运用 AI 建立自己的能力。"
       },
     },
 
@@ -974,7 +1250,3 @@ export const i18n = {
 };
 
 export type Content = typeof i18n.en;
-
-export function getContent(language: Language) {
-  return i18n[language];
-}

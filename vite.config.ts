@@ -150,7 +150,32 @@ function vitePluginManusDebugCollector(): Plugin {
   };
 }
 
-const plugins = [react(), tailwindcss(), jsxLocPlugin(), vitePluginManusRuntime(), vitePluginManusDebugCollector()];
+/** Adds the analytics script only when both variables are set (in the environment or a .env file). */
+function vitePluginAnalytics(): Plugin {
+  let env: Record<string, string> = {};
+
+  return {
+    name: "analytics-script",
+
+    configResolved(config) {
+      env = config.env;
+    },
+
+    transformIndexHtml() {
+      const { VITE_ANALYTICS_ENDPOINT: endpoint, VITE_ANALYTICS_WEBSITE_ID: websiteId } = env;
+      if (!endpoint || !websiteId) return;
+      return [
+        {
+          tag: "script",
+          attrs: { defer: true, src: `${endpoint}/umami`, "data-website-id": websiteId },
+          injectTo: "body",
+        },
+      ];
+    },
+  };
+}
+
+const plugins = [react(), tailwindcss(), jsxLocPlugin(), vitePluginManusRuntime(), vitePluginManusDebugCollector(), vitePluginAnalytics()];
 
 export default defineConfig({
   plugins,

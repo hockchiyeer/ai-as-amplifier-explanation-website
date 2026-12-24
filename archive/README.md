@@ -16,6 +16,7 @@ compiled, tested or served: `tsconfig.json`, `vitest.config.ts` and the Vite con
 | `tests/neural-sections_2026-06-20.spec.tsx` | `client/test/` | Always failed: it imports `src/pages/neuralNetworkLimitations/*`, which are not in the project. |
 | `public/neural-assets_2026-06-20/` | `client/public/neural-assets/` | Two SVGs used by those missing pages; not referenced anywhere. |
 | `client-src_2026-10-24/` | `client/src/` | 62 modules that the app never imports: 12 template leftovers (`DashboardLayout`, `AIChatBox`, `ManusDialog`, `Map`, `ComponentShowcase`, `NotFound`, `useAuth`, `useComposition`, `useMobile`, `usePersistFn`, `i18n-types`, …) and 50 unused shadcn/ui components. Only `button`, `sonner` and `tooltip` remain in `components/ui/`. |
+| `obsolete_2026-12-24/` | `client/`, `server/`, `references/` | Code that no longer served the content or its editing: the `I18nDebug` panel and its test (nothing recorded missing keys any more), server modules that nothing imports (`dataApi`, `heartbeat`, `imageGeneration`, `llm`, `map`, `voiceTranscription`, `storage`) and the heartbeat guide `references/periodic-updates.md`. |
 
 **Restore** any of it by moving it back to the original location, e.g. all of the source files:
 `cp -r archive/client-src_2026-10-24/* client/src/` (then run `npx tsc --noEmit`). Other shadcn/ui components can also be re-added

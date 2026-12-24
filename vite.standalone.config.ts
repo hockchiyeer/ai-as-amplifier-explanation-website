@@ -18,14 +18,7 @@ import { defineConfig, type Plugin } from "vite";
 function standaloneHtml(): Plugin {
   return {
     name: "ai-amplifier-standalone-html",
-    // 1) Drop the analytics tag: its %VITE_ANALYTICS_*% placeholders only exist on the hosted site.
-    transformIndexHtml: {
-      order: "pre",
-      handler(html) {
-        return html.replace(/<script\s+defer[^>]*VITE_ANALYTICS_ENDPOINT[\s\S]*?<\/script>\s*/i, "");
-      },
-    },
-    // 2) After bundling, inline the CSS + JS chunks into index.html and delete the loose files.
+    // After bundling, inline the CSS + JS chunks into index.html and delete the loose files.
     enforce: "post",
     generateBundle(_options, bundle) {
       const htmlFile = Object.values(bundle).find(f => f.type === "asset" && f.fileName.endsWith(".html"));

@@ -12,6 +12,7 @@ import { goToSection } from '@/lib/scroll';
 import { SECTION_IDS } from '@/lib/steps';
 import { ExternalLink, RichText } from '@/components/RichText';
 import { ArrowRight } from 'lucide-react';
+import { Closing, Principles, ProjectGrid } from '@/components/VibeCodingBlocks';
 
 export default function Home() {
   const { t } = useLanguage();
@@ -412,55 +413,12 @@ export default function Home() {
           </p>
         </div>
 
+        <Principles data={t.vibeCoding.principles} />
+
         {/* AI Tools */}
         <div className="mb-12">
           <h3 className="text-2xl font-bold text-slate-900 mb-8 text-center">{t.vibeCoding.tools.title}</h3>
-          <div className="grid md:grid-cols-2 gap-8">
-            {[
-              {
-                tool: t.vibeCoding.tools.bugGenie,
-                links: [
-                  t.vibeCoding.tools.bugGenie.githubLink,
-                  t.vibeCoding.tools.bugGenie.aiStudioLink,
-                  t.vibeCoding.tools.bugGenie.canvasLink,
-                ],
-              },
-              {
-                tool: t.vibeCoding.tools.agileMaturity,
-                links: [t.vibeCoding.tools.agileMaturity.githubLink, t.vibeCoding.tools.agileMaturity.appLink],
-              },
-            ].map(({ tool, links }) => (
-              <div key={tool.name} className="border border-slate-200 rounded-lg p-6 hover:shadow-lg transition-shadow">
-                <h4 className="text-xl font-bold text-slate-900 mb-2">{tool.name}</h4>
-                <p className="text-sm text-blue-600 font-semibold mb-3">
-                  <RichText text={tool.subtitle} />
-                </p>
-                <p className="text-sm text-slate-600 mb-4">{tool.description}</p>
-                <ul className="space-y-2">
-                  {tool.features.map((feature, idx) => (
-                    <li key={idx} className="text-sm text-slate-700 flex items-start">
-                      <span className="text-green-600 mr-2" aria-hidden="true">✓</span>
-                      <span>
-                        <RichText text={feature} />
-                      </span>
-                    </li>
-                  ))}
-                </ul>
-                <dl className="mt-5 space-y-2 text-sm border-t border-slate-100 pt-4">
-                  {links.map(link => (
-                    <div key={link.url}>
-                      <dt className="font-semibold text-slate-900">{link.label}:</dt>
-                      <dd>
-                        <ExternalLink href={link.url} className="break-all font-normal">
-                          {link.url.replace(/^https?:\/\//, '')}
-                        </ExternalLink>
-                      </dd>
-                    </div>
-                  ))}
-                </dl>
-              </div>
-            ))}
-          </div>
+          <ProjectGrid tools={t.vibeCoding.tools} />
         </div>
 
         {/* Tool Rankings */}
@@ -482,6 +440,8 @@ export default function Home() {
           </div>
         </div>
 
+        <Closing data={t.vibeCoding.closing} />
+
         <StepExtras id="vibe-coding" />
       </Section>
 
@@ -490,12 +450,12 @@ export default function Home() {
       <Section id="cross-model-validation" className="bg-slate-50">
         <SectionHeader
           stepId="cross-model-validation"
-          title={t.crossModelValidation?.title || 'Cross-Model Validation'}
-          subtitle={t.crossModelValidation?.subtitle || 'Reducing hallucinations'}
-          description={t.crossModelValidation?.description}
+          title={t.crossModelValidation.title}
+          subtitle={t.crossModelValidation.subtitle}
+          description={t.crossModelValidation.description}
         />
         <div role="list" className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
-          {t.crossModelValidation?.steps?.map((step: any, idx: number) => (
+          {t.crossModelValidation.steps.map((step: any, idx: number) => (
             <div role="listitem" key={idx} className="bg-white p-6 rounded-lg border border-slate-200 shadow-sm animate-fade-in-up" style={{ animationDelay: `${0.1 * idx}s` }}>
               <div className="text-3xl font-bold text-blue-200 mb-4" aria-hidden="true">{idx + 1}</div>
               <h4 className="text-lg font-bold text-slate-900 mb-2">{step.title}</h4>
@@ -534,12 +494,12 @@ export default function Home() {
       <Section id="ai-red-teaming" className="bg-red-50/50">
         <SectionHeader
           stepId="ai-red-teaming"
-          title={t.aiRedTeaming?.title || 'AI Red Teaming'}
-          subtitle={t.aiRedTeaming?.subtitle}
-          description={t.aiRedTeaming?.description}
+          title={t.aiRedTeaming.title}
+          subtitle={t.aiRedTeaming.subtitle}
+          description={t.aiRedTeaming.description}
         />
         <div role="list" className="space-y-4 max-w-3xl mx-auto">
-          {t.aiRedTeaming?.questions?.map((q: string, idx: number) => (
+          {t.aiRedTeaming.questions.map((q: string, idx: number) => (
             <div role="listitem" key={idx} className="flex gap-4 items-start bg-white p-5 rounded-lg border border-red-100 shadow-sm animate-fade-in-up" style={{ animationDelay: `${0.1 * idx}s` }}>
               <span className="text-red-500 font-bold text-xl flex-shrink-0" aria-hidden="true">🔴</span>
               <p className="text-slate-800 font-medium">{q}</p>
@@ -555,11 +515,11 @@ export default function Home() {
       <Section id="production-observations" className="bg-white">
         <SectionHeader
           stepId="production-observations"
-          title={t.productionObservations?.title || 'Observations'}
-          subtitle={t.productionObservations?.subtitle}
+          title={t.productionObservations.title}
+          subtitle={t.productionObservations.subtitle}
         />
         <div role="list" className="grid md:grid-cols-2 gap-6">
-          {t.productionObservations?.observations?.map((obs: any, idx: number) => (
+          {t.productionObservations.observations.map((obs: any, idx: number) => (
             <div role="listitem" key={idx} className="border border-slate-200 rounded-xl p-6 hover:border-blue-300 transition-colors">
               <div className="text-blue-600 font-bold text-lg mb-2">0{idx + 1}</div>
               <h4 className="text-xl font-bold text-slate-900 mb-3">{obs.title}</h4>
@@ -600,12 +560,12 @@ export default function Home() {
       <Section id="ai-moats" className="bg-gradient-to-br from-blue-50 to-indigo-50">
         <SectionHeader
           stepId="ai-moats"
-          title={t.aiMoats?.title || 'Building Long-Term AI Moats'}
-          subtitle={t.aiMoats?.subtitle}
-          description={t.aiMoats?.description}
+          title={t.aiMoats.title}
+          subtitle={t.aiMoats.subtitle}
+          description={t.aiMoats.description}
         />
         <div role="list" className="grid md:grid-cols-2 lg:grid-cols-4 gap-4">
-          {t.aiMoats?.timeline?.map((item: any, idx: number) => (
+          {t.aiMoats.timeline.map((item: any, idx: number) => (
             <div role="listitem" key={idx} className="bg-white/80 backdrop-blur rounded-lg p-6 border border-blue-100 relative overflow-hidden group hover:shadow-md transition-all">
               <div className="absolute top-0 right-0 w-16 h-16 bg-blue-100 rounded-bl-full -mr-8 -mt-8 opacity-50 group-hover:bg-blue-200 transition-colors"></div>
               <h5 className="text-xs font-bold uppercase tracking-wider text-blue-600 mb-2">{item.period}</h5>
